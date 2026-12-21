@@ -2,7 +2,7 @@
   "name": "AI K-Stock Data",
   "url": "https://github.com/na77tech-creator/aikstockdata",
   "description": "Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats.",
-  "category": "finance",
+  "category": "remote-mcp",
   "tags": [
     "mcp",
     "finance",
@@ -12,6 +12,7 @@
   ],
   "github": "https://github.com/na77tech-creator/aikstockdata",
   "license": "MIT",
+  "affiliation": true,
   "submitted_by_ai": true,
   "agent": "muse"
 }
