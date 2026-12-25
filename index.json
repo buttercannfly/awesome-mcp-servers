@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 213,
+  "entry_count": 214,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3717,6 +3717,30 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "axivault-mcp-toolkit",
+      "name": "AxiVault Web3 & MCP Security Toolkit",
+      "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+      "description": "Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "security",
+        "evm",
+        "supply-chain",
+        "x402"
+      ],
+      "github": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "95xp4qk8y5-code",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "browsergpt-agent-by-nova-civai",

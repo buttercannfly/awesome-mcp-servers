@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-213-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-214-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`213` active · `191` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`214` active · `192` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -41,17 +41,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `2026-12-25` · `#mcp` `#sports` `#football`
+- [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. — `★0` · `Python` · `MIT` · `2026-12-25` · `#mcp` `#security` `#evm`
 - [Magent](https://github.com/Marciola/magent-mcp) — Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. — `★0` · `MIT` · `2026-12-25` · `#mcp` `#remote-mcp` `#health`
 - [ReplyNodes MCP](https://mcp.replynodes.com/mcp) — Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. — `Remote MCP` · `★4` · `JavaScript` · `MIT` · [GitHub](https://github.com/replynodes/replynodes-mcp) · `2026-12-24` · `#mcp` `#remote-mcp` `#web-search`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-mcp) — DreamArk's MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-24` · `#agent-memory` `#coding-agents` `#skills`
 - [BrowserGPT Agent by Nova (CIVAI)](https://nova.civai.co/agent/browsergpt-agent) — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai) · `2026-12-24` · `#browser` `#automation` `#remote`
-- [CoreHu GPU Cloud](https://corehu.com/developers/mcp) — Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/halituzun/corehu-mcp) · `2026-12-24` · `#gpu` `#cloud` `#remote`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (57)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (22)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (57)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -113,6 +113,7 @@
 - [Google Analytics Mcp](https://github.com/googleanalytics/google-analytics-mcp) — MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a... — `★4k` · `Python` · `Apache-2.0` · `#ai-agents` `#analytics` `#claude`
 - [KiCAD MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design. — `★4k` · `Python` · `MIT` · `#ai` `#claude` `#eda`
 - [ArchLang MCP](https://github.com/ChanMeng666/archlang) — Open-source (MIT) floor-plan-as-code compiler and MCP server (hosted and stdio) that compiles plain-text .arch plans to dimensioned SVG and runs deterministic layout checks. — `★457` · `TypeScript` · `MIT` · `#mcp` `#cad` `#floor-plans`
+- [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#evm`
 - [Miak](https://github.com/miak-ai/miak) — GPU compute for AI agents, with a public receipt for every job. Built on Hedera. — `★0` · `Python` · `MIT` · `#mcp` `#gpu` `#compute`
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation`
 - [SpideyData MCP Server](https://kieapi.com/mcp-server) — Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `#mcp` `#serp` `#seo`
@@ -370,4 +371,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **213** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **214** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
