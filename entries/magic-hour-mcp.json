@@ -1,0 +1,23 @@
+{
+  "name": "Magic Hour MCP",
+  "url": "https://mcp.magichour.ai/",
+  "description": "Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits.",
+  "category": "remote-mcp",
+  "tags": [
+    "remote-mcp",
+    "video-generation",
+    "image-generation",
+    "audio",
+    "oauth"
+  ],
+  "github": "https://github.com/magichourhq/magic-hour-mcp",
+  "license": "Apache-2.0",
+  "affiliation": true,
+  "submitted_by": "runshouse",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-25",
+  "pushed_at": "2026-12-25",
+  "stars": 10,
+  "language": "Python"
+}
