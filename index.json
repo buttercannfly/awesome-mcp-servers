@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 225,
+  "entry_count": 226,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3445,6 +3445,26 @@
       "pushed_at": "2026-12-23",
       "stars": 4,
       "language": "JavaScript"
+    },
+    {
+      "slug": "gsc-pap",
+      "name": "GSC PAP",
+      "url": "https://mcp.gscpap.com/mcp",
+      "description": "Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT.",
+      "category": "remote-mcp",
+      "tags": [
+        "search-console",
+        "seo",
+        "oauth"
+      ],
+      "github": "https://github.com/aliarifsoydas/gsc-pap-claude-plugin",
+      "license": "MIT",
+      "submitted_by": "aliarifsoydas",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 2
     },
     {
       "slug": "plugmcp-directory-mcp",
