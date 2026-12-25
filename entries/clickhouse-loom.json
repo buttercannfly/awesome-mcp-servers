@@ -1,0 +1,16 @@
+{
+  "name": "ClickHouse Loom",
+  "url": "https://github.com/ClickHouse/loom",
+  "description": "Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite).",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "code-graph",
+    "code-index",
+    "clickhouse",
+    "memory"
+  ],
+  "github": "https://github.com/ClickHouse/loom",
+  "license": "Apache-2.0",
+  "affiliation": true
+}
