@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 214,
+  "entry_count": 215,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3805,6 +3805,29 @@
       "added_at": "2026-12-24",
       "pushed_at": "2026-12-23",
       "stars": 0
+    },
+    {
+      "slug": "daftipul-gtm-rag-workflows",
+      "name": "DafTipul GTM & RAG Workflows",
+      "url": "https://github.com/omeir831/appify-gtm",
+      "description": "MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "rag",
+        "markdown",
+        "pdf",
+        "apify"
+      ],
+      "github": "https://github.com/omeir831/appify-gtm",
+      "affiliation": true,
+      "submitted_by": "omeir831",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-24",
+      "stars": 0,
+      "license": "MIT"
     },
     {
       "slug": "edge-signals",
