@@ -1,0 +1,17 @@
+{
+  "name": "OddiseusWire",
+  "url": "https://oddiwire.com/docs.html",
+  "description": "Hosted, read-only MCP server (https://oddiwire.com/mcp) for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2 and Valorant.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "esports",
+    "odds",
+    "sports-data"
+  ],
+  "affiliation": true,
+  "submitted_by": "AiEnjoyerrrr81",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-25"
+}
