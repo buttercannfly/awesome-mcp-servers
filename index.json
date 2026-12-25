@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 224,
+  "entry_count": 225,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3896,6 +3896,29 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "language": "TypeScript"
+    },
+    {
+      "slug": "gradually-ai-benchmarks",
+      "name": "Gradually AI Benchmarks",
+      "url": "https://www.gradually.ai/",
+      "description": "Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "ai",
+        "benchmarks",
+        "evaluation"
+      ],
+      "github": "https://github.com/blogmojo/gradually-connectors",
+      "affiliation": true,
+      "submitted_by": "blogmojo",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-19",
+      "stars": 0,
+      "language": "Python",
+      "license": "MIT"
     },
     {
       "slug": "leadsets-mcp-server",
