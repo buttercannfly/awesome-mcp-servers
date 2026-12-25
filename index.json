@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 227,
+  "entry_count": 228,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -4052,6 +4052,30 @@
       "stars": 0,
       "language": "Python",
       "license": "MIT"
+    },
+    {
+      "slug": "motionprompt-mcp",
+      "name": "MotionPrompt MCP",
+      "url": "https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts",
+      "description": "Read-only MCP server that searches 22,816 AI video generations and their original prompts across 30 models by text, model, category, aspect ratio, duration and mode. Runs locally on Node.js 18+ with no API key, login or npm install.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "video",
+        "prompts",
+        "search",
+        "read-only"
+      ],
+      "github": "https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "dxstudiobiz-oss",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "musepedia",
