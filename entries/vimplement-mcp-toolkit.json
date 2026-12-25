@@ -1,0 +1,17 @@
+{
+  "name": "vimplement MCP Toolkit",
+  "url": "https://vimplement-tools.pages.dev/x402/",
+  "description": "Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "x402",
+    "sec-edgar",
+    "govcon"
+  ],
+  "github": "https://github.com/bergvictor/vimplement-mcp-toolkit",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
