@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`225` active · `200` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`225` active · `199` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -251,7 +251,6 @@
 - [Veselo MCP](https://veselo.ai/connect) — Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#mcp` `#remote-mcp` `#multimodal`
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
 - [xswap.to](https://xswap.to/developers/) — Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/sagteam-dev/xswap) · `#mcp` `#crypto` `#swap`
-- [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC. — `★0` · `JavaScript` · `MIT` · `#mcp` `#x402` `#finance`
 - [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#analytics`
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `Remote MCP` · `#advertising` `#ad-research` `#meta-ads`
 - [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) — Search B2B creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote MCP server. No API key is required. — `Remote MCP` · `#mcp` `#creators` `#newsletters`
@@ -272,6 +271,7 @@
 - [Supplemental Legal MCP](https://mcp.supplemental.pl/mcp-legal) — Remote MCP server for Polish and EU law: act search and text, citation verification and case law from Sejm ELI, EUR-Lex and SAOS. — `Remote MCP` · `#mcp` `#legal` `#eu-law`
 - [Tenderline.uk](https://tenderline.uk/ai-assistant) — Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#uk-procurement`
 - [whichprogram](https://www.whichprogram.com/mcp/help) — A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. — `Remote MCP` · `#affiliate-marketing` `#research` `#ecommerce`
+- [ZapToll](https://zaptoll.com/) — Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC. — `Remote MCP` · `#mcp` `#x402` `#finance`
 - [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) — Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#payments`
 
 ### MCP Clients, Gateways & SDKs
