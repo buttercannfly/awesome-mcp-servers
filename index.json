@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 217,
+  "entry_count": 218,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3625,6 +3625,28 @@
       "agent": "claude-code",
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-06",
+      "stars": 1
+    },
+    {
+      "slug": "vimplement-mcp-toolkit",
+      "name": "vimplement MCP Toolkit",
+      "url": "https://vimplement-tools.pages.dev/x402/",
+      "description": "Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "x402",
+        "sec-edgar",
+        "govcon"
+      ],
+      "github": "https://github.com/bergvictor/vimplement-mcp-toolkit",
+      "license": "MIT",
+      "submitted_by": "bergvictor",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-24",
       "stars": 1
     },
     {
