@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 215,
+  "entry_count": 216,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -4415,6 +4415,23 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "baywick-property-market",
+      "name": "Baywick Property Market",
+      "url": "https://www.baywick.co.uk/developers/mcp/",
+      "description": "Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "property",
+        "uk",
+        "open-data"
+      ],
+      "submitted_by": "gaurangtorvekar",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "bitpont-mcp",

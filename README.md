@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-215-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-216-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`215` active · `193` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`216` active · `193` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -44,14 +44,14 @@
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. — `★0` · `Python` · `MIT` · `2026-12-25` · `#mcp` `#security` `#evm`
 - [DafTipul GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records. — `★0` · `MIT` · `2026-12-25` · `#mcp` `#rag` `#markdown`
 - [Magent](https://github.com/Marciola/magent-mcp) — Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. — `★0` · `MIT` · `2026-12-25` · `#mcp` `#remote-mcp` `#health`
+- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. — `Remote MCP` · `2026-12-25` · `#mcp` `#property` `#uk`
 - [ReplyNodes MCP](https://mcp.replynodes.com/mcp) — Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. — `Remote MCP` · `★4` · `JavaScript` · `MIT` · [GitHub](https://github.com/replynodes/replynodes-mcp) · `2026-12-24` · `#mcp` `#remote-mcp` `#web-search`
-- [Remembrance](https://remembrance.dev/docs/remembrancer#opt-mcp) — DreamArk's MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-24` · `#agent-memory` `#coding-agents` `#skills`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (22)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (29)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (57)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (22)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (29)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (58)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -248,6 +248,7 @@
 - [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#analytics`
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `Remote MCP` · `#advertising` `#ad-research` `#meta-ads`
 - [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) — Search B2B creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote MCP server. No API key is required. — `Remote MCP` · `#mcp` `#creators` `#newsletters`
+- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. — `Remote MCP` · `#mcp` `#property` `#uk`
 - [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) — Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions. — `Remote MCP` · `#defi` `#lending` `#ethereum`
 - [CorpusIQ](https://corpusiq.io/mcp) — Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. — `Remote MCP` · `#mcp` `#remote-mcp` `#business-data`
 - [FirstSales MCP Server](https://firstsales.io/developers) — Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user's own FirstSales account. — `Remote MCP` · `#mcp` `#email` `#sales`
@@ -372,4 +373,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **215** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **216** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
