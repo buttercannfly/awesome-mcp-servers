@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-220-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-221-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`220` active · `197` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`221` active · `198` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -51,7 +51,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (29)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (60)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (30)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (60)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -173,6 +173,7 @@
 - [DafTipul GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records. — `★0` · `MIT` · `#mcp` `#rag` `#markdown`
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. — `★0` · `TypeScript` · `Apache-2.0` · `#memory` `#mcp` `#coding-agents`
 - [Musepedia](https://github.com/maebahesioru/musepedia) — MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. — `★0` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#wiki`
+- [Regulatory Recall MCP](https://github.com/tehygh-hue/regulatory-recall-mcp) — MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs. — `★0` · `TypeScript` · `MIT` · `#mcp` `#federal-register` `#recalls`
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and pay-per-call API for source-attributed company and product lookups, supplier verification and public-data checks. 366 live services, 31 core MCP tools, 3 free trial calls a day. — `#mcp` `#remote` `#search`
 
 ### Productivity & SaaS Integrations
@@ -377,4 +378,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **220** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **221** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 220,
+  "entry_count": 221,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -4145,6 +4145,30 @@
       "stars": 0,
       "verified_badge": true,
       "badge_verified_at": "2026-12-23"
+    },
+    {
+      "slug": "regulatory-recall-mcp",
+      "name": "Regulatory Recall MCP",
+      "url": "https://github.com/tehygh-hue/regulatory-recall-mcp",
+      "description": "MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "federal-register",
+        "recalls",
+        "openfda",
+        "compliance"
+      ],
+      "github": "https://github.com/tehygh-hue/regulatory-recall-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "tehygh-hue",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "remynd-mcp",
