@@ -1,0 +1,18 @@
+{
+  "name": "Regulatory Recall MCP",
+  "url": "https://github.com/tehygh-hue/regulatory-recall-mcp",
+  "description": "MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "federal-register",
+    "recalls",
+    "openfda",
+    "compliance"
+  ],
+  "github": "https://github.com/tehygh-hue/regulatory-recall-mcp",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "affiliation": true
+}
