@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 218,
+  "entry_count": 219,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3264,6 +3264,29 @@
       "pushed_at": "2026-12-22",
       "stars": 457,
       "language": "TypeScript"
+    },
+    {
+      "slug": "clickhouse-loom",
+      "name": "ClickHouse Loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "description": "Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite).",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "code-graph",
+        "code-index",
+        "clickhouse",
+        "memory"
+      ],
+      "github": "https://github.com/ClickHouse/loom",
+      "license": "Apache-2.0",
+      "affiliation": true,
+      "submitted_by": "zlareb1",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 400,
+      "language": "Python"
     },
     {
       "slug": "mikrotik-mcp",

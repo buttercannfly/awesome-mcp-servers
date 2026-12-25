@@ -12,5 +12,11 @@
   ],
   "github": "https://github.com/ClickHouse/loom",
   "license": "Apache-2.0",
-  "affiliation": true
+  "affiliation": true,
+  "submitted_by": "zlareb1",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-25",
+  "pushed_at": "2026-12-25",
+  "stars": 400,
+  "language": "Python"
 }
