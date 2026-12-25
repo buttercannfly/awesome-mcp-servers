@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 216,
+  "entry_count": 217,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -4299,6 +4299,29 @@
       "added_at": "2026-12-21",
       "pushed_at": "2026-12-21",
       "stars": 0
+    },
+    {
+      "slug": "xswap-to",
+      "name": "xswap.to",
+      "url": "https://xswap.to/developers/",
+      "description": "Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "crypto",
+        "swap",
+        "cross-chain",
+        "payments"
+      ],
+      "github": "https://github.com/sagteam-dev/xswap",
+      "license": "MIT",
+      "submitted_by": "sagteam-dev",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-20",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "zaptoll",
