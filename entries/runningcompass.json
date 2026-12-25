@@ -1,0 +1,21 @@
+{
+  "name": "RunningCompass",
+  "url": "https://www.runningcompass.com/",
+  "description": "Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "running",
+    "sports",
+    "events"
+  ],
+  "github": "https://github.com/blogmojo/runningcompass-connectors",
+  "affiliation": true,
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-25",
+  "pushed_at": "2026-12-14",
+  "stars": 0,
+  "license": "MIT"
+}
