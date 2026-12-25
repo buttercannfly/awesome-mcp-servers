@@ -270,6 +270,7 @@
 - [Tenderline.uk](https://tenderline.uk/ai-assistant) — Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#uk-procurement`
 - [whichprogram](https://www.whichprogram.com/mcp/help) — A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. — `Remote MCP` · `#affiliate-marketing` `#research` `#ecommerce`
 - [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) — Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#payments`
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ### MCP Clients, Gateways & SDKs
 
