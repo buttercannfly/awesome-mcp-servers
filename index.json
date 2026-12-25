@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 221,
+  "entry_count": 222,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -4620,6 +4620,16 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "forbidden-peach",
+      "name": "Forbidden Peach",
+      "url": "https://forbiddenpeach.adamland.net/mcp",
+      "description": "Free AI story videos.",
+      "category": "clients-sdks",
+      "submitted_by": "forbiddenpeach",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-25"
     },
     {
       "slug": "improvado-mcp",
