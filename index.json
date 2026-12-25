@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 219,
+  "entry_count": 220,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -4096,6 +4096,30 @@
       "pushed_at": "2026-11-20",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "pipedream-to-n8n-migration-mcp",
+      "name": "Pipedream to n8n Migration MCP",
+      "url": "https://github.com/tehygh-hue/pipedream-n8n-mcp",
+      "description": "MCP server that audits Pipedream workflow exports, converts them into importable n8n workflow JSON, and diffs the step mapping.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "pipedream",
+        "n8n",
+        "workflow",
+        "migration"
+      ],
+      "github": "https://github.com/tehygh-hue/pipedream-n8n-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "tehygh-hue",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "project-opbou",
