@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 234,
+  "entry_count": 235,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -5079,6 +5079,24 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-24"
+    },
+    {
+      "slug": "tronergy",
+      "name": "Tronergy",
+      "url": "https://tronergy.io",
+      "description": "Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX.",
+      "category": "remote-mcp",
+      "tags": [
+        "tron",
+        "usdt",
+        "remote-mcp",
+        "payments"
+      ],
+      "affiliation": true,
+      "submitted_by": "vladyslav-prytula",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-26"
     },
     {
       "slug": "whichprogram",
