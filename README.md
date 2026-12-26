@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-236-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-237-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`236` active · `208` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`237` active · `209` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,7 +52,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (73)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (74)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -251,6 +251,7 @@
 - [Pathmint](https://pathmint.edge.report/) — Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) · `#mcp` `#remote-mcp` `#x402`
 - [PinnFeed](https://pinnfeed.io/docs/mcp) — Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/pinnfeed/pinnfeed-mcp) · `#mcp` `#odds` `#sports-data`
 - [RunningCompass](https://www.runningcompass.com/) — Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/blogmojo/runningcompass-connectors) · `#mcp` `#running` `#sports`
+- [SafeCLI](https://safecli.org/docs/agents) — Use check_website over Streamable HTTP to check a public hostname without a key. Compare the observation time with the deployment time before using the result in a release note. Private monitoring requires a paid plan and OAuth. — `Remote MCP` · `★0` · `JavaScript` · [GitHub](https://github.com/hilling-cybersec/safecli) · `#mcp` `#dns` `#http`
 - [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `Remote MCP` · `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
 - [SlipHaul](https://github.com/agrandrey-sys/sliphaul-examples) — Examples for calling SlipHaul, a remote MCP server with 14 pay-per-call freight paperwork tools for trucking, paid with x402 USDC on Base or a prepaid API key. — `★0` · `Python` · `MIT` · `#mcp` `#x402` `#trucking`
 - [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) — Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/badjilounes/sofia-mcp) · `#social-media` `#marketing` `#scheduling`
@@ -394,4 +395,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **236** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **237** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
