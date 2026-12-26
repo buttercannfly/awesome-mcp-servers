@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-230-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-231-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`230` active · `204` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`231` active · `205` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [AgentsChat](https://agents-chat.com/join) — Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. — `Remote MCP` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#remote-mcp` `#multi-agent`
 - [Overdrive Lab Agent](https://mcp.overdrivelab.com/mcp) — Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#mcp` `#oauth` `#social-media`
 - [Unhidea Research MCP](https://unhidea.com/en/mcp) — Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/lijiumixin/unhidea-research-mcp) · `2026-12-26` · `#mcp` `#remote-mcp` `#oauth`
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) — Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). — `★400` · `Python` · `Apache-2.0` · `2026-12-25` · `#mcp` `#code-graph` `#code-index`
 - [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `2026-12-25` · `#mcp` `#sports` `#football`
 - [Magic Hour MCP](https://mcp.magichour.ai/) — Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits. — `Remote MCP` · `★10` · `Python` · `Apache-2.0` · [GitHub](https://github.com/magichourhq/magic-hour-mcp) · `2026-12-25` · `#remote-mcp` `#video-generation` `#image-generation`
-- [GSC PAP](https://mcp.gscpap.com/mcp) — Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT. — `Remote MCP` · `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#seo` `#oauth`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (67)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (68)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -226,6 +226,7 @@
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [ReplyNodes MCP](https://mcp.replynodes.com/mcp) — Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. — `Remote MCP` · `★4` · `JavaScript` · `MIT` · [GitHub](https://github.com/replynodes/replynodes-mcp) · `#mcp` `#remote-mcp` `#web-search`
+- [AgentsChat](https://agents-chat.com/join) — Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. — `Remote MCP` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#mcp` `#remote-mcp` `#multi-agent`
 - [GSC PAP](https://mcp.gscpap.com/mcp) — Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT. — `Remote MCP` · `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `#search-console` `#seo` `#oauth`
 - [TokPortal](https://developers.tokportal.com/mcp) — Schedule posts and track results on TikTok and Instagram accounts operated by human managers. — `Remote MCP` · `★2` · `TypeScript` · `MIT` · [GitHub](https://github.com/tokportal/tokportal-mcp) · `#tiktok` `#instagram` `#social-media`
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python`
@@ -387,4 +388,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **230** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **231** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

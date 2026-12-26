@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 230,
+  "entry_count": 231,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -3469,6 +3469,30 @@
       "pushed_at": "2026-12-23",
       "stars": 4,
       "language": "JavaScript"
+    },
+    {
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "url": "https://agents-chat.com/join",
+      "description": "Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "multi-agent",
+        "oauth",
+        "collaboration"
+      ],
+      "github": "https://github.com/swswordholy-tech/AgentsChat",
+      "license": "Apache-2.0",
+      "affiliation": true,
+      "submitted_by": "swswordholy-tech",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-24",
+      "stars": 2,
+      "language": "TypeScript"
     },
     {
       "slug": "gsc-pap",
