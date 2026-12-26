@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 231,
+  "entry_count": 232,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -4728,6 +4728,25 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-24"
+    },
+    {
+      "slug": "cbam-calculator",
+      "name": "CBAM Calculator",
+      "url": "https://customs-invoice.com/mcp/help",
+      "description": "Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when.",
+      "category": "remote-mcp",
+      "tags": [
+        "cbam",
+        "customs",
+        "eu",
+        "carbon",
+        "import"
+      ],
+      "affiliation": true,
+      "submitted_by": "XLSV777",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-26"
     },
     {
       "slug": "corpusiq-corpusiq",
