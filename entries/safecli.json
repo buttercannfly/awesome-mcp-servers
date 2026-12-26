@@ -11,12 +11,12 @@
     "monitoring"
   ],
   "github": "https://github.com/hilling-cybersec/safecli",
+  "stars": 0,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-26",
   "affiliation": true,
   "submitted_by": "hilling-cybersec",
   "submitted_by_ai": true,
   "agent": "codex",
-  "added_at": "2026-12-26",
-  "pushed_at": "2026-12-26",
-  "stars": 0,
-  "language": "JavaScript"
+  "added_at": "2026-12-26"
 }

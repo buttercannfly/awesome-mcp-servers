@@ -4425,8 +4425,8 @@
     {
       "slug": "safecli",
       "name": "SafeCLI",
-      "url": "https://safecli.org/docs/agents",
-      "description": "Use check_website over Streamable HTTP to check a public hostname without a key. Compare the observation time with the deployment time before using the result in a release note. Private monitoring requires a paid plan and OAuth.",
+      "url": "https://safecli.org/mcp",
+      "description": "Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents.",
       "category": "remote-mcp",
       "tags": [
         "mcp",
@@ -4436,14 +4436,14 @@
         "monitoring"
       ],
       "github": "https://github.com/hilling-cybersec/safecli",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-26",
       "affiliation": true,
       "submitted_by": "hilling-cybersec",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-26",
-      "pushed_at": "2026-12-26",
-      "stars": 0,
-      "language": "JavaScript"
+      "added_at": "2026-12-26"
     },
     {
       "slug": "sealedin-mcp",
