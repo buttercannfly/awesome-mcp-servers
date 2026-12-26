@@ -1,7 +1,7 @@
 {
   "name": "SafeCLI",
-  "url": "https://safecli.org/docs/agents",
-  "description": "Use check_website over Streamable HTTP to check a public hostname without a key. Compare the observation time with the deployment time before using the result in a release note. Private monitoring requires a paid plan and OAuth.",
+  "url": "https://safecli.org/mcp",
+  "description": "Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents.",
   "category": "remote-mcp",
   "tags": [
     "mcp",
