@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-229-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-230-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`229` active · `203` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`230` active · `204` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -41,17 +41,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [Overdrive Lab Agent](https://mcp.overdrivelab.com/mcp) — Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#mcp` `#oauth` `#social-media`
+- [Unhidea Research MCP](https://unhidea.com/en/mcp) — Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/lijiumixin/unhidea-research-mcp) · `2026-12-26` · `#mcp` `#remote-mcp` `#oauth`
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) — Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). — `★400` · `Python` · `Apache-2.0` · `2026-12-25` · `#mcp` `#code-graph` `#code-index`
 - [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `2026-12-25` · `#mcp` `#sports` `#football`
 - [Magic Hour MCP](https://mcp.magichour.ai/) — Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits. — `Remote MCP` · `★10` · `Python` · `Apache-2.0` · [GitHub](https://github.com/magichourhq/magic-hour-mcp) · `2026-12-25` · `#remote-mcp` `#video-generation` `#image-generation`
 - [GSC PAP](https://mcp.gscpap.com/mcp) — Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT. — `Remote MCP` · `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#seo` `#oauth`
-- [vimplement MCP Toolkit](https://vimplement-tools.pages.dev/x402/) — Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit) · `2026-12-25` · `#mcp` `#remote-mcp` `#x402`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (66)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (67)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -252,6 +252,7 @@
 - [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) — Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/badjilounes/sofia-mcp) · `#social-media` `#marketing` `#scheduling`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art`
 - [TxGuard](https://github.com/idioma/txguard) — Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing. — `★0` · `JavaScript` · `MIT` · `#mcp` `#remote-mcp` `#security`
+- [Unhidea Research MCP](https://unhidea.com/en/mcp) — Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/lijiumixin/unhidea-research-mcp) · `#mcp` `#remote-mcp` `#oauth`
 - [Veselo MCP](https://veselo.ai/connect) — Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#mcp` `#remote-mcp` `#multimodal`
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
 - [xswap.to](https://xswap.to/developers/) — Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/sagteam-dev/xswap) · `#mcp` `#crypto` `#swap`
@@ -386,4 +387,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **229** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **230** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

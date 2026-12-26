@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 229,
+  "entry_count": 230,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -4483,6 +4483,29 @@
       "pushed_at": "2026-12-24",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "unhidea-research-mcp",
+      "name": "Unhidea Research MCP",
+      "url": "https://unhidea.com/en/mcp",
+      "description": "Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "oauth",
+        "finance",
+        "research"
+      ],
+      "github": "https://github.com/lijiumixin/unhidea-research-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "lijiumixin",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-13",
+      "stars": 0
     },
     {
       "slug": "veselo-mcp",
