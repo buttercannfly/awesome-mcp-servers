@@ -1,0 +1,10 @@
+{
+  "name": "SwapRail",
+  "url": "https://github.com/idioma/swaprail",
+  "description": "Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator; quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard safety precheck with no API key.",
+  "category": "remote-mcp",
+  "tags": ["mcp", "remote-mcp", "defi", "dex", "swap", "evm"],
+  "github": "https://github.com/idioma/swaprail",
+  "license": "MIT",
+  "affiliation": true
+}
