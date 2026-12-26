@@ -121,8 +121,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 228,
-  "updated_at": "2026-12-25",
+  "entry_count": 229,
+  "updated_at": "2026-12-26",
   "entries": [
     {
       "slug": "n8n",
@@ -4145,6 +4145,29 @@
       "added_at": "2026-12-24",
       "pushed_at": "2026-12-23",
       "stars": 0
+    },
+    {
+      "slug": "overdrive-lab-agent",
+      "name": "Overdrive Lab Agent",
+      "url": "https://mcp.overdrivelab.com/mcp",
+      "description": "Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "oauth",
+        "social-media",
+        "streamable-http"
+      ],
+      "github": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+      "affiliation": true,
+      "submitted_by": "smg-agent-ops[bot]",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-10",
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "MIT"
     },
     {
       "slug": "pathmint",
