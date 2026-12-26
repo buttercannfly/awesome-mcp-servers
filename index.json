@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 235,
+  "entry_count": 236,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -4259,6 +4259,27 @@
       "pushed_at": "2026-11-20",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "pinnfeed",
+      "name": "PinnFeed",
+      "url": "https://pinnfeed.io/docs/mcp",
+      "description": "Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "odds",
+        "sports-data",
+        "pinnacle"
+      ],
+      "github": "https://github.com/pinnfeed/pinnfeed-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "pinnfeed",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-08",
+      "stars": 0
     },
     {
       "slug": "pipedream-to-n8n-migration-mcp",
