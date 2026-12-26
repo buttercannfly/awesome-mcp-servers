@@ -25,7 +25,7 @@ browser-web, developer-tools, databases-storage, search-knowledge, productivity-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/submit.schema.json
-- Complete JSON Index (233 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
+- Complete JSON Index (234 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ browser-web, developer-tools, databases-storage, search-knowledge, productivity-
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 - https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
 
-## Top Active Entries (60 / 233)
+## Top Active Entries (60 / 234)
 - [AgentsChat](https://agents-chat.com/join) [★2] (remote-mcp): Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae.
 - [Project Opbou](https://github.com/danvj/opbou-mcp) [★0] (remote-mcp): Remote Streamable HTTP MCP server (https://api.oplet.nz/mcp) with 8 deterministic B2B, DNS/domain intelligence, GEO/AI-search audit, and Markdown extraction tools. Pay per call via x402 USDC on Base; free previews available.
 - [n8n](https://github.com/n8n-io/n8n) [★215k] (remote-mcp): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
@@ -96,4 +96,4 @@ browser-web, developer-tools, databases-storage, search-knowledge, productivity-
 - [Open Seo Mcp Claude Skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) [★13.1k] (search-knowledge): Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
 - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) [★12.4k] (other): MCP Server for Ghidra
 
-_(Showing top 60 of 233 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json for the complete catalog.)_
+_(Showing top 60 of 234 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json for the complete catalog.)_
