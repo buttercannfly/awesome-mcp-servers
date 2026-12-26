@@ -1,0 +1,12 @@
+{
+  "name": "Unhidea Research MCP",
+  "url": "https://unhidea.com/en/mcp",
+  "description": "Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk.",
+  "category": "remote-mcp",
+  "tags": ["mcp", "remote-mcp", "oauth", "finance", "research"],
+  "github": "https://github.com/lijiumixin/unhidea-research-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
