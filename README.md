@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-232-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-233-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`232` active · `205` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`233` active · `206` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,17 +42,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [AgentsChat](https://agents-chat.com/join) — Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `Remote MCP` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#remote-mcp` `#multi-agent`
+- [LoopGuard](https://github.com/adityawirawan002/loopguard) — Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). — `★0` · `JavaScript` · `MIT` · `2026-12-26` · `#mcp` `#defi` `#pendle`
 - [Overdrive Lab Agent](https://mcp.overdrivelab.com/mcp) — Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#mcp` `#oauth` `#social-media`
 - [Unhidea Research MCP](https://unhidea.com/en/mcp) — Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/lijiumixin/unhidea-research-mcp) · `2026-12-26` · `#mcp` `#remote-mcp` `#oauth`
 - [CBAM Calculator](https://customs-invoice.com/mcp/help) — Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. — `Remote MCP` · `2026-12-26` · `#cbam` `#customs` `#eu`
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) — Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). — `★400` · `Python` · `Apache-2.0` · `2026-12-25` · `#mcp` `#code-graph` `#code-index`
-- [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `2026-12-25` · `#mcp` `#sports` `#football`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (69)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (24)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (70)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -244,6 +244,7 @@
 - [Edge Signals](https://signals.edge.report/) — Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) · `#mcp` `#remote-mcp` `#x402`
 - [Gradually AI Benchmarks](https://www.gradually.ai/) — Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/blogmojo/gradually-connectors) · `#mcp` `#ai` `#benchmarks`
 - [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification`
+- [LoopGuard](https://github.com/adityawirawan002/loopguard) — Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). — `★0` · `JavaScript` · `MIT` · `#mcp` `#defi` `#pendle`
 - [Magent](https://github.com/Marciola/magent-mcp) — Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#health`
 - [OpeningsFirst](https://github.com/arpitpatel25/openingsfirst-mcp) — Hosted job search MCP server over 150,000+ company career pages in the US and India: search jobs, check H-1B filings, tailor a résumé, track applications. OAuth; one free run, then paid. — `★0` · `MIT` · `#jobs` `#job-search` `#career`
 - [Overdrive Lab Agent](https://mcp.overdrivelab.com/mcp) — Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `#mcp` `#oauth` `#social-media`
@@ -390,4 +391,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **232** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **233** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 232,
+  "entry_count": 233,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -4012,6 +4012,29 @@
       "pushed_at": "2026-12-07",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "loopguard",
+      "name": "LoopGuard",
+      "url": "https://github.com/adityawirawan002/loopguard",
+      "description": "Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP).",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "defi",
+        "pendle",
+        "morpho",
+        "remote-mcp"
+      ],
+      "github": "https://github.com/adityawirawan002/loopguard",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "adityawirawan002",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-26",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "magent",
