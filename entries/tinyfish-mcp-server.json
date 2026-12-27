@@ -1,0 +1,16 @@
+{
+  "name": "TinyFish MCP Server",
+  "url": "https://github.com/tinyfish-io/tinyfish-mcp-server",
+  "description": "Official TinyFish MCP server for live web search, page fetching and extraction, browser automation, remote browser sessions, and page monitoring.",
+  "category": "browser-web",
+  "tags": [
+    "mcp",
+    "web-search",
+    "browser-automation",
+    "content-extraction"
+  ],
+  "github": "https://github.com/tinyfish-io/tinyfish-mcp-server",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true
+}
