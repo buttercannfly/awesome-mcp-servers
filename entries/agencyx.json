@@ -1,0 +1,17 @@
+{
+  "name": "AgencyX",
+  "url": "https://agencyx.dev/developers",
+  "description": "Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp, OAuth 2.1 or token) for the AgencyX website builder. Agents create, edit and publish pages, blog posts, forms and SEO settings. Free plan: 1 editor, 10 pages.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "website-builder",
+    "cms",
+    "oauth"
+  ],
+  "license": "Proprietary",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
