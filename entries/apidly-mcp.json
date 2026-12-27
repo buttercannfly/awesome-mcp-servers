@@ -1,0 +1,14 @@
+{
+  "name": "Apidly MCP Server",
+  "url": "https://github.com/apidly-ltd/apidly-mcp",
+  "description": "Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules.",
+  "category": "cloud-devops",
+  "tags": [
+    "mcp",
+    "gpu",
+    "javascript",
+    "infrastructure"
+  ],
+  "github": "https://github.com/apidly-ltd/apidly-mcp",
+  "license": "Apache-2.0"
+}
