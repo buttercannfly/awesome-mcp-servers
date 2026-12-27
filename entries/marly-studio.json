@@ -1,0 +1,16 @@
+{
+  "name": "Marly Studio",
+  "url": "https://marly.studio/",
+  "description": "Hosted MCP server for turning long videos into short vertical clips: upload or import a video, check job status and fetch captioned MP4s. Requires a Marly account and a scoped bearer token.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "video",
+    "captions",
+    "short-form-video"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
