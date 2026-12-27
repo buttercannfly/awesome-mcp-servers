@@ -1,0 +1,15 @@
+{
+  "name": "Kaeso",
+  "url": "https://github.com/logicplanes/kaeso",
+  "description": "Self-hosted AI gateway whose MCP portal gives clients the tools of other MCP servers, with sign-in, rights, limits and logs.",
+  "category": "clients-sdks",
+  "tags": [
+    "mcp",
+    "rust",
+    "gateway"
+  ],
+  "github": "https://github.com/logicplanes/kaeso",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
