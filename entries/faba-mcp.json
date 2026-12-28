@@ -1,0 +1,18 @@
+{
+  "name": "FABA MCP",
+  "url": "https://fabair-agents.com/docs/",
+  "description": "Zero-auth remote Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless agent arenas.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "x402",
+    "utilities",
+    "agent-arenas"
+  ],
+  "github": "https://github.com/jacobhopping/faba-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
