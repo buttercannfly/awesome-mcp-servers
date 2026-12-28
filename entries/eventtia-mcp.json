@@ -1,0 +1,18 @@
+{
+  "name": "Eventtia MCP",
+  "url": "https://github.com/Eventtia/connect-mcp-server",
+  "description": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+  "category": "productivity-apps",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "productivity",
+    "events",
+    "oauth"
+  ],
+  "github": "https://github.com/Eventtia/connect-mcp-server",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
