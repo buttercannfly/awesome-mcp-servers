@@ -1,0 +1,16 @@
+{
+  "name": "Airscale MCP Server",
+  "url": "https://docs.airscale.io/mcp/airscale-mcp-server",
+  "description": "Official remote MCP server for B2B prospecting and data enrichment from 30+ data providers: search companies and people, find verified emails and phone numbers, and run AI lead research.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "b2b-data",
+    "lead-generation",
+    "enrichment"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
