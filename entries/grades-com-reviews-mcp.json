@@ -1,0 +1,10 @@
+{
+  "name": "Grades.com Reviews MCP",
+  "url": "https://github.com/smart-sites/grades-reviews-mcp",
+  "description": "Hosted remote MCP server for Grades.com review management: read and search a business's reviews, draft replies you confirm, send review requests and check AI Reputation. OAuth sign-in; paid plans with a 14-day trial.",
+  "category": "remote-mcp",
+  "tags": ["mcp", "reviews", "review-management", "oauth", "remote"],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
