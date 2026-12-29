@@ -1,0 +1,16 @@
+{
+  "name": "MOTSELL VPS Catalog MCP",
+  "url": "https://github.com/motsell/vps-catalog-mcp",
+  "description": "Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json.",
+  "category": "cloud-devops",
+  "tags": [
+    "mcp",
+    "vps",
+    "cloud",
+    "go",
+    "catalog"
+  ],
+  "github": "https://github.com/motsell/vps-catalog-mcp",
+  "license": "MIT",
+  "affiliation": true
+}
