@@ -1,0 +1,17 @@
+{
+  "name": "Shuka Price",
+  "url": "https://shukaplanet.com/developers/mcp/",
+  "description": "Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "pricing",
+    "subscriptions",
+    "price-comparison"
+  ],
+  "github": "https://github.com/xwdeshenghuo/shuka-price",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "muse"
+}
