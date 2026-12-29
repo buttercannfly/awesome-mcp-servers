@@ -1,0 +1,16 @@
+{
+  "name": "Zipline",
+  "url": "https://zipline.fast/docs/mcp",
+  "description": "Hosted Streamable HTTP MCP server (https://zipline.fast/mcp, GitHub OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs. Needs a Zipline account.",
+  "category": "cloud-devops",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "github-actions",
+    "ci-cd",
+    "devops"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
