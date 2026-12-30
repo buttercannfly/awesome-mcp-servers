@@ -1,0 +1,16 @@
+{
+  "name": "Depot",
+  "url": "https://depot.dev/docs/mcp",
+  "description": "Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account.",
+  "category": "cloud-devops",
+  "tags": [
+    "mcp",
+    "remote",
+    "ci",
+    "docker",
+    "oauth"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
