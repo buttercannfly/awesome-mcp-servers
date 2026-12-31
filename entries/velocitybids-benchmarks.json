@@ -1,0 +1,16 @@
+{
+  "name": "VelocityBids Benchmarks",
+  "url": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp",
+  "description": "Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files.",
+  "category": "search-knowledge",
+  "tags": [
+    "procurement",
+    "open-data",
+    "typescript"
+  ],
+  "github": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
