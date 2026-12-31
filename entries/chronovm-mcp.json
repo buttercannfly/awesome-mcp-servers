@@ -1,0 +1,14 @@
+{
+  "name": "ChronoVM MCP",
+  "url": "https://chronovm.com/docs/mcp",
+  "description": "Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents.",
+  "category": "remote-mcp",
+  "tags": [
+    "remote-mcp",
+    "sandbox",
+    "microvm",
+    "kvm",
+    "ai-agents"
+  ],
+  "affiliation": true
+}
