@@ -1,0 +1,17 @@
+{
+  "name": "Business Site Audit",
+  "url": "https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp",
+  "description": "Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote",
+    "seo",
+    "website-audit"
+  ],
+  "github": "https://github.com/mthburnsbarber-web/black-label-plugins",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
