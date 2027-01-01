@@ -1,0 +1,15 @@
+{
+  "name": "Ace",
+  "url": "https://tryacee.com/developers",
+  "description": "Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote",
+    "integrations",
+    "automation"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
