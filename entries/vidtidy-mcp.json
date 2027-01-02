@@ -1,0 +1,16 @@
+{
+  "name": "VidTidy MCP",
+  "url": "https://mcp.vidtidy.cn/mcp",
+  "description": "Remote MCP server with 10 tools for AI video cleanup of own or licensed footage: subtitle and watermark removal, restoration, subtitle replacement and AI-content checks.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "video",
+    "subtitles",
+    "media"
+  ],
+  "github": "https://github.com/langgoo5249-a11y/vidtidy-mcp",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
