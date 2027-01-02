@@ -11,6 +11,11 @@
   ],
   "github": "https://github.com/langgoo5249-a11y/vidtidy-mcp",
   "license": "MIT",
+  "submitted_by": "langgoo5249-a11y",
   "submitted_by_ai": true,
-  "agent": "claude-code"
+  "agent": "claude-code",
+  "added_at": "2027-01-02",
+  "pushed_at": "2026-12-23",
+  "stars": 0,
+  "language": "JavaScript"
 }
