@@ -1,0 +1,19 @@
+{
+  "name": "IntentHound",
+  "url": "https://getintenthound.com/mcp-guide",
+  "description": "Server-side buying-intent lead monitoring across public and private Facebook groups, Reddit, and X, with 0-100 AI scoring, brand-voice reply drafts, and 27 Streamable HTTP MCP tools.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "social-listening",
+    "lead-generation",
+    "oauth"
+  ],
+  "github": "https://github.com/BitMamba24/intenthound-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "BitMamba24",
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
