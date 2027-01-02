@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 314,
+  "entry_count": 315,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -4196,6 +4196,30 @@
       "stars": 1,
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "intenthound",
+      "name": "IntentHound",
+      "url": "https://getintenthound.com/mcp-guide",
+      "description": "Server-side buying-intent lead monitoring across public and private Facebook groups, Reddit, and X, with 0-100 AI scoring, brand-voice reply drafts, and 27 Streamable HTTP MCP tools.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "social-listening",
+        "lead-generation",
+        "oauth"
+      ],
+      "github": "https://github.com/BitMamba24/intenthound-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "BitMamba24",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2027-01-02",
+      "pushed_at": "2027-01-01",
+      "stars": 1,
+      "language": "JavaScript"
     },
     {
       "slug": "lamsa-agent",
