@@ -1,0 +1,21 @@
+{
+  "name": "ZOOOP",
+  "url": "https://zooop.ai/api-docs#mcp",
+  "description": "Hosted MCP server (Streamable HTTP, OAuth) that makes AI videos and images from trend templates or text prompts, and quotes the credit cost before each run. Needs a ZOOOP account.",
+  "category": "remote-mcp",
+  "tags": [
+    "ai-video",
+    "image-generation",
+    "templates",
+    "remote"
+  ],
+  "github": "https://github.com/zooopai/zooop-mcp",
+  "affiliation": true,
+  "submitted_by": "zooopai",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2027-01-02",
+  "pushed_at": "2026-11-29",
+  "stars": 0,
+  "license": "MIT"
+}

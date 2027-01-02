@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-317-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-318-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`317` active · `264` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`318` active · `265` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -57,14 +57,14 @@
 - [Public Data Desk MCP](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp) — Local MCP server that searches SAM.gov contract opportunities, Grants.gov grants, USAspending awards, and the CMS NPI Registry. Optional tools run Public Data Desk Apify actors with the user's own Apify account. — `★0` · `Python` · `MIT` · [GitHub](https://github.com/Git2TheChoppa/public-data-desk-examples) · `2027-01-02` · `#mcp` `#public-data` `#government`
 - [Shiqu MCP](https://www.shiqu.net/mcp) — Discover new tech products and rankings via remote MCP. Read-only tools need no token; drafting and submitting products use OAuth. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/reenva/shiqu-MCP) · `2027-01-02` · `#mcp` `#remote-mcp` `#search`
 - [VidTidy MCP](https://mcp.vidtidy.cn/mcp) — Remote MCP server with 10 tools for AI video cleanup of own or licensed footage: subtitle and watermark removal, restoration, subtitle replacement and AI-content checks. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/langgoo5249-a11y/vidtidy-mcp) · `2027-01-02` · `#mcp` `#video` `#subtitles`
+- [ZOOOP](https://zooop.ai/api-docs#mcp) — Hosted MCP server (Streamable HTTP, OAuth) that makes AI videos and images from trend templates or text prompts, and quotes the credit cost before each run. Needs a ZOOOP account. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/zooopai/zooop-mcp) · `2027-01-02` · `#ai-video` `#image-generation` `#templates`
 - [GenPlenty MCP](https://genplenty.com/api/mcp) — Hosted OAuth MCP server for selecting image and video models, estimating credits before submission, tracking generation jobs and retrieving outputs. — `Remote MCP` · `★0` · [GitHub](https://github.com/CreativeValue/genplenty-mcp) · `2027-01-02` · `#image-generation` `#video-generation` `#oauth`
-- [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) — Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp — `★0` · `Python` · `MIT` · [GitHub](https://github.com/mthburnsbarber-web/black-label-plugins) · `2027-01-01` · `#mcp` `#remote` `#seo`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (32)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (40)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (119)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (32)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (40)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (120)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -335,6 +335,7 @@
 - [VidTidy MCP](https://mcp.vidtidy.cn/mcp) — Remote MCP server with 10 tools for AI video cleanup of own or licensed footage: subtitle and watermark removal, restoration, subtitle replacement and AI-content checks. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/langgoo5249-a11y/vidtidy-mcp) · `#mcp` `#video` `#subtitles`
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
 - [xswap.to](https://xswap.to/developers/) — Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/sagteam-dev/xswap) · `#mcp` `#crypto` `#swap`
+- [ZOOOP](https://zooop.ai/api-docs#mcp) — Hosted MCP server (Streamable HTTP, OAuth) that makes AI videos and images from trend templates or text prompts, and quotes the credit cost before each run. Needs a ZOOOP account. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/zooopai/zooop-mcp) · `#ai-video` `#image-generation` `#templates`
 - [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#analytics`
 - [Ace](https://tryacee.com/developers) — Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp — `Remote MCP` · `#mcp` `#remote` `#integrations`
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `Remote MCP` · `#advertising` `#ad-research` `#meta-ads`
@@ -487,4 +488,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **317** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **318** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
