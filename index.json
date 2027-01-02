@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 318,
+  "entry_count": 319,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -4887,6 +4887,28 @@
       "stars": 0,
       "language": "JavaScript",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "filingpulse",
+      "name": "FilingPulse",
+      "url": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/filingpulse",
+      "description": "Hosted MCP server that reads SEC EDGAR Form 4 insider trades, 8-K material events, and SC 13D/13G activist stakes.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "sec",
+        "finance",
+        "public-data"
+      ],
+      "github": "https://github.com/Git2TheChoppa/public-data-desk-examples",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Git2TheChoppa",
+      "submitted_by_ai": true,
+      "added_at": "2027-01-02",
+      "pushed_at": "2027-01-02",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "fine-goods-gift-catalog",
